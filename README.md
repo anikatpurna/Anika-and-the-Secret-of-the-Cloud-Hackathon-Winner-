@@ -1,7 +1,7 @@
 # Anika-and-the-Secret-of-the-Cloud-Hackathon-Winner
 
 Storymap: https://storymaps.arcgis.com/stories/3411c35753aa467780f0b508dbfa9535
-Winner Announcement - DevPost: https://devpost.com/software/anika-and-the-secret-of-the-cloud
+: Winner Announcement - DevPost: https://devpost.com/software/anika-and-the-secret-of-the-cloud
 
 
 
